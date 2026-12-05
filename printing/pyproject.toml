@@ -1,0 +1,15 @@
+[project]
+name = "printing"
+version = "1.0.0"
+authors = [
+  { name="A1DEN"},
+]
+description = "More Printing Tools"
+readme = "README.md"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
