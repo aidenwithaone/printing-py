@@ -1,16 +1,27 @@
-# Functions
-- center(text) : Centers Text
-- backspace() : Removes the Last Line
-### Classes
+> [!WARNING]
+> This is in Beta, Meaning Somethings may NOT WORK AS EXPECTED!\
+> If Something like that Happens, Report it.
 
+### Features
 ```
--- color : Sets the Color of Text
-    | red
-    | blue
-    | green
-    | purple
-    | cyan
-    | white
-    | black
-
+╔═╦═> color : Sets the Color of Text
+║ ╠> red
+║ ╠> blue
+║ ╠> green
+║ ╠> purple
+║ ╠> cyan
+║ ╠> black
+║ ╚> white
+║
+╠═╦═> cursor : Terminal Cursor Stuff
+║ ╠> hide
+║ ╚> show
+║
+╠═══> clear : Clears the Terminal
+╠═══> center : Centers Text
+╠═══> right : Puts Text to the Right (Margin Optional)
+╠═══> box : Puts text in a Box
+╠═══> div : Adds a Divider
+╠═══> noend : Prints text Without Going to a New Line
+╚═══> backspace : Clears and Gos to the Line before=
 ```
