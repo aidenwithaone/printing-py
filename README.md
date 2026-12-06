@@ -1,7 +1,7 @@
 <div align=center>
 
 # Printing ( Python Library )
-
+![Static Badge](https://img.shields.io/badge/Version-v1.0.0-blue)
 </div>
 
 > [!WARNING]
