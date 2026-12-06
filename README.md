@@ -8,6 +8,14 @@
 > This is in Beta, Meaning Somethings may NOT WORK AS EXPECTED!\
 > If Something like that Happens, Report it.
 
+### How To Install
+> [!IMPORTANT]
+> printing is NOT on pip yet. You will Need to Install Locally.
+- Download the github repo
+- extract it
+- to go your terminal
+- enter the command "pip install [PATH]" and replace [PATH] with the path to /printing
+
 ### Features
 ```
 ╔═╦═> color : Sets the Color of Text
