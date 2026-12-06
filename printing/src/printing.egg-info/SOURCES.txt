@@ -1,0 +1,9 @@
+LICENSE
+pyproject.toml
+src/printing/__init__.py
+src/printing/__main__.py
+src/printing/core.py
+src/printing.egg-info/PKG-INFO
+src/printing.egg-info/SOURCES.txt
+src/printing.egg-info/dependency_links.txt
+src/printing.egg-info/top_level.txt
